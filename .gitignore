@@ -1,0 +1,46 @@
+# ---- Qt / C++ 构建产物 ----
+build/
+release/
+debug/
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+*.qmake.stash
+Makefile
+Makefile.*
+.qmake.stash
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# ---- Qt Creator / IDE ----
+*.pro.user
+*.pro.user.*
+.vscode/
+.idea/
+
+# ---- 运行/调试时生成 ----
+logs/
+ticket_system_log.txt
+equipment_room.json
+build_errors.json
+build_output.txt
+temp_print_ticket_*.xlsx
+*.tmp
+*.bak
+*.restore
+
+# ---- 票库里实际使用的单据（只保留目录结构）----
+Ticket_System_zero/票库/**/*.xlsx
+Ticket_System_zero/票库/**/.ticket_library.json
+
+# ---- 与本项目无关的本地资料 ----
+_verify/
+skills/
+nul

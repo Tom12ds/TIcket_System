@@ -1,0 +1,40 @@
+#include <windows.h>
+
+#pragma code_page(65001)
+
+IDI_ICON1	ICON	DISCARDABLE	"D:\\ZHUOMIAN\\Ticket_System\\Ticket_System_zero\\icon\\test1.ico"
+
+VS_VERSION_INFO VERSIONINFO
+	FILEVERSION 1,0,0,0
+	PRODUCTVERSION 1,0,0,0
+	FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+	FILEFLAGS VS_FF_DEBUG
+#else
+	FILEFLAGS 0x0L
+#endif
+	FILEOS VOS__WINDOWS32
+	FILETYPE VFT_APP
+	FILESUBTYPE 0x0L
+	BEGIN
+		BLOCK "StringFileInfo"
+		BEGIN
+			BLOCK "080404b0"
+			BEGIN
+				VALUE "CompanyName", "[著作权人名称]\0"
+				VALUE "FileDescription", "电力操作票管理系统\0"
+				VALUE "FileVersion", "1.0.0.0\0"
+				VALUE "LegalCopyright", "版权所有 (C) 2025 [著作权人名称]\0"
+				VALUE "LegalTrademarks", "\0"
+				VALUE "OriginalFilename", "Ticket_System_zero.exe\0"
+				VALUE "ProductName", "电力操作票管理系统\0"
+				VALUE "ProductVersion", "1.0.0.0\0"
+			END
+		END
+		BLOCK "VarFileInfo"
+		BEGIN
+			VALUE "Translation", 0x0804, 1200
+		END
+	END
+/* End of Version info */
+
